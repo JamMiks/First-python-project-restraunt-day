@@ -1,7 +1,7 @@
 price_towar = float(input("Введите стоимость покупки: "))
 if price_towar < 2000:
     skidka = 0
-elif price_towar >= 2000 and 5000:
+elif price_towar <= 5000:
     skidka = 5
 elif price_towar > 5000:
     skidka = 10
